@@ -1,0 +1,5 @@
+ X-O Game
+│
+├── index.html     # Main game structure
+├── style.css      # All animations & design
+└── script.js      # Game logic
